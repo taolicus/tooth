@@ -4,7 +4,7 @@
   "description": "Multiplayer game concept.",
   "main": "server/server.js",
   "scripts": {
-    "start": "nodemon server/server.js"
+    "start": "go run server/server.go"
   },
   "dependencies": {
     "cors": "^2.8.5",
